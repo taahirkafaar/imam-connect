@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join | Imam Connect</title>
+  <meta name="description" content="Create an Imam Connect account for individuals or institutions.">
+  <meta name="theme-color" content="#0b3b2e">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="register">
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+
+    <div class="auth-wrap">
+      <aside class="auth-side">
+        <div class="arabic" style="font-size:2rem;color:var(--gold-light);margin-bottom:1rem">بَلِّغُوا عَنِّي وَلَوْ آيَةً</div>
+        <p style="font-style:italic;font-family:var(--font-display);font-size:1.15rem;margin-top:-.4rem">“Convey from me, even if it is one verse.” — Ṣaḥīḥ al-Bukhārī</p>
+        <h2 class="mt-3">Join Imam Connect</h2>
+        <p>One accessible and trusted platform bringing Islamic institutions and the people who serve them closer together.</p>
+        <ul><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 12l3 3 5-6"/></svg><span>Free to join for individuals and institutions</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 12l3 3 5-6"/></svg><span>Verified profiles build trust and credibility</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 12l3 3 5-6"/></svg><span>Starting in South Africa, growing internationally</span></li></ul>
+      </aside>
+      <div class="auth-main"><div class="auth-box">
+        <h1 id="reg-title">Create your profile</h1><p class="muted mb-3">Already registered? <a href="login.html">Sign in</a></p>
+        <div class="role-select">
+          <div class="role-option" data-role="individual" tabindex="0"><span class="ro-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4.5"/><path d="M3.5 21a8.5 8.5 0 0117 0"/></svg></span><div><strong>Individual</strong><span>Imam, hafiz, teacher, lecturer, muadhin, khateeb…</span></div></div>
+          <div class="role-option" data-role="institution" tabindex="0"><span class="ro-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></svg></span><div><strong>Institution</strong><span>Masjid, madrasah, Islamic school or organisation</span></div></div>
+        </div>
+        <form id="reg-form" novalidate>
+          <div class="field"><label for="r-name" id="r-name-label">Full name</label><input type="text" id="r-name" autocomplete="name"></div>
+          <div class="field hidden" data-for="institution"><label for="r-itype">Institution type <span class="req">*</span></label><select id="r-itype"></select></div>
+          <div class="field" data-for="individual"><label for="r-headline">Primary role / headline</label><input type="text" id="r-headline" list="r-headline-list" placeholder="e.g. Hafiz & Qur'an Teacher"><datalist id="r-headline-list"></datalist></div>
+          <div class="form-row"><div class="field"><label for="r-email">Email address <span class="req">*</span></label><input type="email" id="r-email" autocomplete="email"></div>
+            <div class="field"><label for="r-phone">Phone number</label><input type="tel" id="r-phone" autocomplete="tel"></div></div>
+          <div class="form-row"><div class="field"><label for="r-city">City / town <span class="req">*</span></label><input type="text" id="r-city"></div>
+            <div class="field"><label for="r-prov">Province <span class="req">*</span></label><select id="r-prov"></select></div></div>
+          <div class="field hidden" data-for="institution"><label for="r-contact">Contact person (name &amp; role)</label><input type="text" id="r-contact" placeholder="e.g. Br. Ahmed – Secretary"></div>
+          <div class="field" data-for="individual"><label for="r-gender">Gender</label><select id="r-gender"><option value="">Prefer not to say</option><option>Male</option><option>Female</option></select></div>
+          <div class="form-row"><div class="field"><label for="r-pass">Password <span class="req">*</span></label><input type="password" id="r-pass" autocomplete="new-password"><span class="hint">At least 6 characters</span></div>
+            <div class="field"><label for="r-pass2">Confirm password <span class="req">*</span></label><input type="password" id="r-pass2" autocomplete="new-password"></div></div>
+          <label class="check"><input type="checkbox" id="r-terms"> I agree to the Imam Connect terms of use and community code of conduct, and confirm that the information I provide is truthful.</label>
+          <button class="btn btn-gold btn-block btn-lg mt-2" type="submit">Create account</button>
+        </form>
+      </div></div>
+    </div>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

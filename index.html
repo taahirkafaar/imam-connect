@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imam Connect — Connecting Islamic institutions with those who serve</title>
+  <meta name="description" content="Imam Connect helps mosques, madrasahs and Islamic schools in South Africa find imams, huffaz, teachers and Islamic professionals.">
+  <meta name="theme-color" content="#0b3b2e">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+          <h1>Connecting Islamic institutions with <em>those who serve</em> the Ummah</h1>
+          <p class="hero-lead">The trusted platform where masajid, madaris and Islamic schools find qualified imams, huffaz, teachers and scholars — and where those with knowledge find meaningful opportunities to serve.</p>
+          <form class="hero-search" id="hero-search" role="search">
+            <input type="search" id="hs-q" placeholder="Role, keyword or institution…" aria-label="Keyword">
+            <select id="hs-cat" aria-label="Category"></select>
+            <select id="hs-prov" aria-label="Province"></select>
+            <button class="btn btn-primary" type="submit"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7.5"/><path d="M21 21l-4.5-4.5"/></svg> Search</button>
+          </form>
+          <div class="hero-quick">Popular:
+            <a href="opportunities.html?cat=Imam">Imam</a>
+            <a href="opportunities.html?cat=Hafiz+%26+Qur%27an+Teacher">Hifz teacher</a>
+            <a href="opportunities.html?cat=Muadhin">Muadhin</a>
+            <a href="opportunities.html?q=Taraweeh">Taraweeh</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="arch-frame"><div class="arch-frame-inner">
+            <div class="ayah">وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ</div>
+            <div class="ayah-tr">“And cooperate in righteousness and piety.”</div>
+            <div class="ayah-ref">Sūrat al-Māʾidah · 5:2</div>
+          </div></div>
+          <div class="hero-stat-float float-1"><span class="ic"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2M2 13h20"/></svg></span><div><strong class="float-vac">0</strong>Open opportunities</div></div>
+          <div class="hero-stat-float float-2"><span class="ic"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span><div><strong class="float-inst">0</strong>Verified institutions</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip"><div class="container"><div class="inner">
+      <div class="stat"><strong id="stat-vac">0</strong><span>Open opportunities</span></div>
+      <div class="stat"><strong id="stat-inst">0</strong><span>Registered institutions</span></div>
+      <div class="stat"><strong id="stat-ind">0</strong><span>Islamic professionals</span></div>
+      <div class="stat"><strong id="stat-ver">0</strong><span>Verified accounts</span></div>
+    </div></div></section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Opportunities to serve</span><h2>Browse by role</h2><div class="ornament"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.6 4.7L19.8 4.2l-1.5 5.2L23 12l-4.7 2.6 1.5 5.2-5.2-1.5L12 23l-2.6-4.7-5.2 1.5 1.5-5.2L1 12l4.7-2.6-1.5-5.2 5.2 1.5z"/></svg></div><p>From the mimbar to the madrasah classroom — find the role where your knowledge can benefit the community.</p></div>
+        <div class="grid grid-4" id="cat-grid"></div>
+        <div class="center mt-3"><a href="opportunities.html" class="btn btn-outline">View all opportunities <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Latest</span><h2>Recently advertised positions</h2><div class="ornament"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.6 4.7L19.8 4.2l-1.5 5.2L23 12l-4.7 2.6 1.5 5.2-5.2-1.5L12 23l-2.6-4.7-5.2 1.5 1.5-5.2L1 12l4.7-2.6-1.5-5.2 5.2 1.5z"/></svg></div></div>
+        <div class="results-grid" id="latest-vacs" style="grid-template-columns:repeat(auto-fill,minmax(340px,1fr))"></div>
+        <div class="center mt-3"><a href="opportunities.html" class="btn btn-primary">Explore all opportunities <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container center">
+        <div class="section-head"><span class="eyebrow">How it works</span><h2>Simple, dignified, trusted</h2><div class="ornament"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.6 4.7L19.8 4.2l-1.5 5.2L23 12l-4.7 2.6 1.5 5.2-5.2-1.5L12 23l-2.6-4.7-5.2 1.5 1.5-5.2L1 12l4.7-2.6-1.5-5.2 5.2 1.5z"/></svg></div></div>
+        <div class="tabs-pill"><button class="active" data-how="ind">For individuals</button><button data-how="inst">For institutions</button></div>
+        <div class="steps how-panel" id="how-ind" style="text-align:left">
+          <div class="step"><h4>Create your profile</h4><p>Register for free and add your qualifications, ijazah, teaching experience and areas of expertise.</p></div>
+          <div class="step"><h4>Get verified</h4><p>Upload certificates and supporting documents to earn a verified badge that institutions trust.</p></div>
+          <div class="step"><h4>Discover &amp; apply</h4><p>Search by role and province, save opportunities and apply directly with your profile.</p></div>
+          <div class="step"><h4>Connect &amp; serve</h4><p>Track your applications, receive status updates and communicate with institutions in one place.</p></div>
+        </div>
+        <div class="steps how-panel hidden" id="how-inst" style="text-align:left">
+          <div class="step"><h4>Register your institution</h4><p>Create a profile for your masjid, madrasah, school or organisation with location and contact details.</p></div>
+          <div class="step"><h4>Verify your organisation</h4><p>Submit registration documents to receive a verified badge and priority placement.</p></div>
+          <div class="step"><h4>Advertise vacancies</h4><p>Post positions in minutes — imams, huffaz, teachers, muadhins, khateebs and more.</p></div>
+          <div class="step"><h4>Review &amp; recruit</h4><p>Manage applications, shortlist candidates, invite to interview and message applicants directly.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ayah-banner">
+      <div class="container">
+        <div class="arabic">خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ</div>
+        <p class="tr">“The best of you are those who learn the Qur’an and teach it.”</p>
+        <div class="ref">Ṣaḥīḥ al-Bukhārī · 5027</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-2" style="align-items:center;gap:3rem">
+          <div>
+            <span class="eyebrow" style="font-size:.76rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold-dark);font-weight:700">Built on trust</span>
+            <h2 class="mt-1">A platform the community can rely on</h2>
+            <p class="muted mt-2">Every institution and individual can be verified by the Imam Connect team. Our moderators review listings, respond to reports and ensure the platform remains a safe, respectful space.</p>
+            <div class="stack mt-3">
+              <div class="feature"><div class="f-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div><div><h4>Verification system</h4><p>Institutions submit registration documents; individuals submit IDs and Islamic qualifications.</p></div></div>
+              <div class="feature"><div class="f-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.5 5.1L2 12v6a2 2 0 002 2h16a2 2 0 002-2v-6l-3.5-6.9A2 2 0 0016.7 4H7.3a2 2 0 00-1.8 1.1z"/></svg></div><div><h4>Organised recruitment</h4><p>Application tracking, shortlisting, interview invitations and notes — all in one dashboard.</p></div></div>
+              <div class="feature"><div class="f-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div><div><h4>Direct communication</h4><p>Built-in messaging keeps conversations between institutions and candidates clear and on record.</p></div></div>
+            </div>
+          </div>
+          <div>
+            <h3 class="mb-2">Featured verified institutions</h3>
+            <div class="grid grid-2" id="featured-inst"></div>
+            <div class="mt-2"><a href="institutions.html" class="btn btn-ghost">Browse the institution directory <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm" style="padding-bottom:5rem">
+      <div class="container">
+        <div class="cta-band">
+          <div><h3>Seeking to serve?</h3><p>Imams, huffaz, Qur’an teachers, Islamic Studies graduates, lecturers and khateebs — create your professional profile today.</p>
+            <a href="register.html?role=individual" class="btn btn-gold guest-only"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4.5"/><path d="M3.5 21a8.5 8.5 0 0117 0"/></svg> Create my profile</a> <a href="opportunities.html" class="btn btn-outline-light">Browse opportunities</a></div>
+          <div class="divider"><h3>Recruiting for your institution?</h3><p>Masajid, madaris, Islamic schools and organisations — advertise vacancies and reach qualified candidates.</p>
+            <a href="register.html?role=institution" class="btn btn-gold guest-only"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></svg> Register institution</a> <a href="candidates.html" class="btn btn-outline-light">Find candidates</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candidates | Imam Connect</title>
+  <meta name="description" content="Find imams, huffaz, Qur'an teachers and Islamic professionals.">
+  <meta name="theme-color" content="#0b3b2e">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="candidates">
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <section class="page-hero"><div class="container">
+      <div class="crumbs"><a href="index.html">Home</a> / Candidates</div>
+      <h1>Find Islamic professionals</h1><p>Imams, huffaz, Qur’an and madrasah teachers, lecturers, muadhins and khateebs ready to serve.</p>
+    </div></section>
+    <section class="section-sm"><div class="container">
+      <div class="alert alert-info hidden" id="cand-note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span>Contact details and documents are only visible to registered institutions. <a href="register.html?role=institution">Register your institution</a> to contact candidates.</span></div>
+      <form class="card toolbar" id="cand-filters" style="padding:1rem">
+        <input type="search" id="c-q" placeholder="Search name, skill or city…" class="grow">
+        <select id="c-skill"></select><select id="c-prov"></select>
+        <label class="check" style="margin:0"><input type="checkbox" id="c-ver"> Verified</label>
+        <label class="check" style="margin:0"><input type="checkbox" id="c-otw"> Open to opportunities</label>
+      </form>
+      <p class="muted mb-2" id="c-count"></p>
+      <div class="results-grid" id="cand-grid" style="grid-template-columns:repeat(auto-fill,minmax(340px,1fr))"></div>
+    </div></section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

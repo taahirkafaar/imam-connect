@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Institutions | Imam Connect</title>
+  <meta name="description" content="Directory of masajid, madaris and Islamic schools on Imam Connect.">
+  <meta name="theme-color" content="#0b3b2e">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="institutions">
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <section class="page-hero"><div class="container">
+      <div class="crumbs"><a href="index.html">Home</a> / Institutions</div>
+      <h1>Institution directory</h1><p>Discover the masajid, madaris, Islamic schools and organisations recruiting on Imam Connect.</p>
+    </div></section>
+    <section class="section-sm"><div class="container">
+      <form class="card toolbar" id="inst-filters" style="padding:1rem">
+        <input type="search" id="i-q" placeholder="Search by name, city or suburb…" class="grow">
+        <select id="i-type"></select><select id="i-prov"></select>
+        <label class="check" style="margin:0"><input type="checkbox" id="i-ver"> Verified only</label>
+      </form>
+      <p class="muted mb-2" id="i-count"></p>
+      <div class="results-grid" id="inst-grid" style="grid-template-columns:repeat(auto-fill,minmax(340px,1fr))"></div>
+    </div></section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

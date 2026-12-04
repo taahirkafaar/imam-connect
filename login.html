@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in | Imam Connect</title>
+  <meta name="description" content="Sign in to Imam Connect.">
+  <meta name="theme-color" content="#0b3b2e">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+
+    <div class="auth-wrap">
+      <aside class="auth-side">
+        <div class="arabic" style="font-size:2rem;color:var(--gold-light);margin-bottom:1rem">أَهْلًا وَسَهْلًا</div>
+        <h2>Welcome back</h2>
+        <p>Sign in to manage your profile, applications, vacancies and messages.</p>
+        <ul><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 12l3 3 5-6"/></svg><span>Track every application in real time</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 12l3 3 5-6"/></svg><span>Message institutions and candidates directly</span></li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 12l3 3 5-6"/></svg><span>Get verified and build trust</span></li></ul>
+      </aside>
+      <div class="auth-main"><div class="auth-box">
+        <h1>Sign in</h1><p class="muted mb-3">Don’t have an account? <a href="register.html">Join Imam Connect free</a></p>
+        <div id="li-error"></div>
+        <form id="login-form" novalidate>
+          <div class="field"><label for="li-email">Email address</label><input type="email" id="li-email" autocomplete="email" required></div>
+          <div class="field"><label for="li-pass">Password</label><div style="position:relative"><input type="password" id="li-pass" autocomplete="current-password" required><button type="button" id="toggle-pass" class="btn btn-ghost btn-sm" style="position:absolute;right:4px;top:50%;transform:translateY(-50%)" aria-label="Show password"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div>
+          <div class="flex between mb-2"><label class="check" style="margin:0"><input type="checkbox" checked> Keep me signed in</label><a href="#" id="forgot" class="small">Forgot password?</a></div>
+          <button class="btn btn-primary btn-block btn-lg" type="submit">Sign in</button>
+        </form>
+        <div class="demo-box"><strong>Demo accounts</strong> — click to sign in instantly:
+          <div class="flex flex-wrap">
+            <button class="btn btn-light btn-sm" data-demo="yusuf.ebrahim@example.com|demo123"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4.5"/><path d="M3.5 21a8.5 8.5 0 0117 0"/></svg> Individual (Imam)</button>
+            <button class="btn btn-light btn-sm" data-demo="masjid.assalaam@example.com|demo123"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></svg> Institution (Masjid)</button>
+            <button class="btn btn-light btn-sm" data-demo="admin@imamconnect.co.za|admin123"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg> Administrator</button>
+          </div>
+          <p class="xs muted mt-1">All demo accounts use password <code>demo123</code> (admin: <code>admin123</code>).</p>
+        </div>
+      </div></div>
+    </div>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

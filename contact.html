@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Imam Connect</title>
+  <meta name="description" content="Contact the Imam Connect team.">
+  <meta name="theme-color" content="#0b3b2e">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <section class="page-hero"><div class="container">
+      <div class="crumbs"><a href="index.html">Home</a> / Contact</div>
+      <h1>Contact us</h1><p>Questions, partnerships or concerns — we would love to hear from you.</p>
+    </div></section>
+    <section class="section"><div class="container"><div class="grid" style="grid-template-columns:1fr 1.4fr;gap:2.5rem;align-items:start">
+      <div class="stack">
+        <div class="card"><h4 class="mb-1">Get in touch</h4><ul class="info-list">
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><span><a href="mailto:info@imamconnect.co.za">info@imamconnect.co.za</a><br><span class="xs muted">General enquiries</span></span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span><a href="mailto:verify@imamconnect.co.za">verify@imamconnect.co.za</a><br><span class="xs muted">Verification support</span></span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-7.5 7-13a7 7 0 10-14 0c0 5.5 7 13 7 13z"/><circle cx="12" cy="9" r="2.5"/></svg><span>South Africa<br><span class="xs muted">Serving communities nationwide</span></span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3 2"/></svg><span>Mon – Fri, 09:00 – 16:00<br><span class="xs muted">Closed during Jumu’ah (12:00 – 14:00 Fri)</span></span></li></ul></div>
+        <div class="card" id="report"><h4 class="mb-1"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7"/></svg> Report a concern</h4><p class="small muted">If you encounter a suspicious listing, fraudulent profile or inappropriate behaviour, use the <strong>Report</strong> button on the listing/profile, or select “Report a concern” in the form.</p></div>
+      </div>
+      <form class="card" id="contact-form" novalidate style="padding:2rem">
+        <h3 class="mb-2">Send us a message</h3>
+        <div class="alert alert-success hidden" id="ct-done"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 12l3 3 5-6"/></svg><span>JazakAllahu khayran — your message has been received. We will respond within 2 working days, insha’Allah.</span></div>
+        <div class="form-row"><div class="field"><label for="ct-name">Your name <span class="req">*</span></label><input type="text" id="ct-name"></div>
+          <div class="field"><label for="ct-email">Email <span class="req">*</span></label><input type="email" id="ct-email"></div></div>
+        <div class="field"><label for="ct-subject">Subject</label><select id="ct-subject"><option>General enquiry</option><option>Institution registration</option><option>Verification support</option><option>Partnership enquiry</option><option>Technical support</option><option>Report a concern</option></select></div>
+        <div class="field"><label for="ct-msg">Message <span class="req">*</span></label><textarea id="ct-msg" rows="6"></textarea></div>
+        <button class="btn btn-primary btn-lg" type="submit">Send message</button>
+      </form>
+    </div></div></section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>
